@@ -1,0 +1,9 @@
+body{
+    margin: 30;    
+    font:bold 20px arial,verdana;
+    text-align: left;
+    color: white;
+    background-image: url("20240204_122723.jpg");
+    background-size: cover;
+    height: 100%;
+}

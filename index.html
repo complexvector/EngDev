@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+  <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ICT</title>
+    <link rel="stylesheet" href="style.css"
+</head>
+
+  <body>
+    
+    <p></p>  
+    <h1 style="color: black;">Electrical and Communications Engineering</h1>
+    <p></p>
+     <p style="color: black;">The current time is: <span id="currentTime"></span></p>
+    <script>
+function updateTime() {
+  const now = new Date();
+  const timeString = now.toLocaleTimeString(); // Formats the time based on user's locale
+  document.getElementById('currentTime').textContent = timeString;
+}
+// Update the time immediately when the page loads
+updateTime();
+// Update the time every second
+setInterval(updateTime, 1000); 
+</script>
+    <p></p> 
+    <p>I have over 38 years management and engineering expertise in engineering projects. 
+      The majority of my experience has been in consulting engineering specializing in infrastructure and building services.</p>
+    <p>My expertise includes projects in the health, retail, commercial, industrial, recreational and government sectors
+      with including high and low voltage infrastructure and distribution, internal and external lighting, control systems, energy management, security, 
+      power generation systems and ICT services.</p>
+    <p>I have held positions including consultant, project manager, director, associate director, senior electrical engineer, technical officer
+      as well as undertaken roles as facilities engineering advisor, part time university lecturer, seminar presenter, 
+      engineering paper author, engineering committee member, awards judge and mentor.</p> 
+   <p>
+      <b>Additional Info Page
+      <a href="info.html"> Link</Info></a></b>
+    </p>  
+</body>
+</html>
